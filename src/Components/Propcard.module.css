@@ -1,0 +1,16 @@
+.card {
+    padding: 20px;
+    box-shadow: 0 0 2px 3px gray;
+    border-radius: 10px;
+    display: flex;
+    margin: 20px;
+}
+
+.card h4{
+    margin: 20px;
+    text-align: justify;
+}
+
+.img{
+    height: 200px;
+}

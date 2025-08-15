@@ -1,0 +1,46 @@
+.song{
+   
+    background-color: #ea2d2d;
+    border: 3px solid black;
+    margin-top: 150px;
+    margin-left: 350px;
+    padding: 10px;
+    height: 150px;
+    width: 700px;
+    border-radius: 30px;
+    align-items: center;
+    box-shadow: 0px 2px 0px 2px rgb(10, 10, 10);
+    transition: background 0.4s, transform 0.2s, box-shadow 0.4s;
+}
+
+.song audio{
+    border: 2px solid black;
+    border-radius: 30px;
+    margin-left: 180px;
+}
+
+.song button {
+    background: linear-gradient(90deg, #d73b53 0%, #79c2db,#6e1dc4 100%);
+    color: #fff;
+    border: 1px solid black;
+    border-radius: 12px;
+    padding: 12px 32px;
+    color: black;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 10px 8px;
+    box-shadow: 0 4px 16px rgba(8, 8, 8, 0.15);
+    transition: background 0.4s, transform 0.2s, box-shadow 0.4s;
+}
+
+.song button:hover {
+    background: linear-gradient(90deg, #f3efef 0%, #f9f7f5 100%);
+    transform: scale(1.1) translateY(-3px);
+    box-shadow: 0 8px 24px rgba(215, 109, 119,0.25);
+}
+
+.song:hover{
+    transform: scale(1) translateY(-3px);
+    box-shadow: 0 8px 24px rgba(226, 90, 104, 0.25);
+}

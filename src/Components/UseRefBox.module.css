@@ -1,0 +1,23 @@
+/* *{
+    background-color: black;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+}
+
+@keyframes refAnime{
+    0%{
+       transition:  transform 0.2s, translateX(0);
+    }
+
+     100%{
+        transform: translateX(400px);
+    }
+} */
+
+
+
+

@@ -1,0 +1,10 @@
+.parent{
+    background-color: rgb(157, 96, 213);
+    padding: 20px;
+}
+
+.parent img{
+    height: 250px;
+    margin-left: 40px;
+    border: 3px solid black;
+}

@@ -1,0 +1,11 @@
+.card{
+    background-color: red;
+    padding: 20px;
+    width: 300px;
+    border: 2px solid black;
+    margin: 20px;
+}
+
+.card  h2{
+    text-decoration: underline;
+}

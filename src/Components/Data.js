@@ -1,0 +1,2 @@
+export let carDesc1 = "Named after the Thar Desert, Thar was first introduced in 2010 as a modernized version of the Mahindra Major, which was based on the Mahindra MM540, which was in production in India since the 1980s.The Thar was designed to be a rugged, reliable, and affordable off-road vehicle that could handle the rough terrain found in many parts of India. Its design is based on the Jeep CJ series, which Mahindra had been producing under license since the 1940s."
+
